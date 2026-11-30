@@ -1,6 +1,6 @@
 # Object Detection + Distance Estimation for Robot Navigation
 
-**Author:** <Dheerajkumar Ramasubramanian> · ERIC Robotics ML assignment
+**Author:** Dheerajkumar Ramasubramanian · ERIC Robotics ML assignment
 
 This project detects **cones, barriers and stop signs** with a fine-tuned YOLO model. It estimates each object's distance from the camera with **pinhole-camera geometry** and labels the boxes like `Cone, 1.5m`. The model is then optimized for edge devices with **INT8 quantization, pruning and a lightweight backbone**, and FPS is benchmarked on CPU and GPU.
 
@@ -164,7 +164,7 @@ Visual before/after (same images through every variant): `results/before_after/`
 ---
 
 ## Contact
-- **Name:** <Dheerajkumar Ramasubramanian>
+- **Name:** Dheerajkumar Ramasubramanian
 - **Phone:** +91 96113 28405
 - **Email:** dheeraj94187@gmail.com
 - **GitHub:** [Dheerajkumar76](https://github.com/Dheerajkumar76)

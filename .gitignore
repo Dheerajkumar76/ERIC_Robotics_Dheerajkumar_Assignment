@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+datasets/
+runs/
+weights/*
+!weights/.gitkeep
+*.onnx
+*.engine
+*.pt
+*.mp4
+.env
+
+# keep the final fine-tuned weights (small) so reviewers can run inference
+!weights/*_nav3.pt

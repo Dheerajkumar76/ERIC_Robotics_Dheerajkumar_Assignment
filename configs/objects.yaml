@@ -1,0 +1,18 @@
+# Real-world size priors (metres) for the size-based (pinhole) distance method,
+# and whether the object stands on the ground (enables the ground-contact method).
+#
+# Heights are used by default because box height is less affected by viewing
+# angle than width. Tune these for the objects in your robot's environment.
+
+cone:
+  height_m: 0.70        # standard 28" traffic cone (small indoor cones ~0.30-0.45)
+  width_m: 0.36
+  on_ground: true
+barrier:
+  height_m: 1.00        # typical jersey / road-works barrier
+  width_m: null         # width varies too much between barrier types
+  on_ground: true
+stop_sign:
+  height_m: 0.75        # 30" octagon (MUTCD R1-1 standard); face only, pole excluded
+  width_m: 0.75
+  on_ground: false      # mounted on a pole: box bottom does not touch the ground

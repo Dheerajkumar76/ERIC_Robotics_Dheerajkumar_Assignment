@@ -1,0 +1,12 @@
+ultralytics>=8.3.0
+torch>=2.1
+torchvision>=0.16
+opencv-python>=4.8
+numpy>=1.24
+pyyaml>=6.0
+tqdm>=4.65
+onnx>=1.15
+onnxslim>=0.1.30
+onnxruntime>=1.17        # use onnxruntime-gpu on CUDA machines
+roboflow>=1.1            # only for scripts/download_roboflow.py
+pytest>=7.0

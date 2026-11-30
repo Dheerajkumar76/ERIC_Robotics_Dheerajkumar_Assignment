@@ -1,0 +1,28 @@
+# Camera model used for distance estimation.
+#
+# Option A (preferred): fill fx/fy/cx/cy from a real calibration
+#   python scripts/calibrate_camera.py --images "calib/*.jpg" --out configs/camera.yaml
+# Option B: leave fx/fy null and give the sensor data; focal length in pixels is derived as
+#   f_px = focal_length_mm / pixel_size_mm   (pixel_size_um / 1000)
+# Option C: leave everything null and give the horizontal FOV:
+#   f_px = (image_width / 2) / tan(hfov / 2)
+#
+# The defaults below approximate a BDD100K-style dash camera (1280x720, ~ 64 deg HFOV).
+# They are NOT official BDD100K intrinsics: replace them with your robot's calibration.
+
+image_width: 1280
+image_height: 720
+
+fx: null
+fy: null
+cx: null            # null -> image centre
+cy: null
+
+focal_length_mm: null
+pixel_size_um: null
+
+hfov_deg: 64.0
+
+# Mounting (used by the ground-plane method and the bird's-eye view)
+camera_height_m: 1.25   # height of the optical centre above the ground
+pitch_deg: 0.0          # positive = camera tilted down towards the ground

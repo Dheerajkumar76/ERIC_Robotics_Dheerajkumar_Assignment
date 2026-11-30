@@ -1,0 +1,9 @@
+variant,weights,device,precision,size_mb,fps_end_to_end,latency_ms_mean,latency_ms_p95,preprocess_ms,inference_ms,postprocess_ms,map50,map50_95
+PyTorch FP32 (baseline),weights/optimized/yolo11n_nav3.pt,Tesla T4,FP32,5.51,83.7,11.94,16.37,0.84,9.69,1.05,0.7133,0.4977
+PyTorch FP16,weights/optimized/yolo11n_nav3.pt,Tesla T4,FP16,5.51,56.1,17.82,16.63,0.88,15.35,1.09,0.7133,0.4977
+Pruned 30% FP32,weights/optimized/yolo11n_nav3_pruned30.pt,Tesla T4,FP32,5.53,97.6,10.24,11.6,0.79,8.1,1.01,0.6993,0.4896
+TensorRT FP16,weights/optimized/yolo11n_nav3.engine,Tesla T4,FP16,57.04,245.6,4.07,4.81,0.92,1.63,1.08,0.7121,0.4941
+PyTorch FP32 (baseline),weights/optimized/yolo11n_nav3.pt,Intel(R) Xeon(R) CPU @ 2.00GHz,FP32,5.51,16.1,62.08,70.72,1.4,59.21,0.81,0.7133,0.4977
+Pruned 30% FP32,weights/optimized/yolo11n_nav3_pruned30.pt,Intel(R) Xeon(R) CPU @ 2.00GHz,FP32,5.53,16.5,60.52,65.57,1.28,58.0,0.8,0.6993,0.4896
+ONNX Runtime FP32,weights/optimized/yolo11n_nav3.onnx,Intel(R) Xeon(R) CPU @ 2.00GHz,FP32,10.67,16.9,59.22,62.02,1.71,56.02,1.04,0.7134,0.4961
+ONNX Runtime INT8 (static PTQ),weights/optimized/yolo11n_nav3_int8.onnx,Intel(R) Xeon(R) CPU @ 2.00GHz,INT8,3.18,12.8,78.16,81.43,2.3,74.24,1.15,0.7075,0.4877

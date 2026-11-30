@@ -31,7 +31,7 @@ def main():
     from ultralytics import YOLO
 
     name = a.name or Path(a.model).stem
-    common = dict(data=a.data, imgsz=a.imgsz, batch=a.batch, device=a.device, project=a.project,
+    common = dict(data=a.data, imgsz=a.imgsz, batch=a.batch, device=a.device, project=str(Path(a.project).resolve()),
                   workers=a.workers, cos_lr=True, close_mosaic=5, patience=15,
                   # augmentations suited to robot / road scenes (no vertical flips: signs & cones are upright)
                   fliplr=0.5, flipud=0.0, hsv_h=0.015, hsv_s=0.6, hsv_v=0.4, degrees=0.0,
